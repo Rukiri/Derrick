@@ -1,0 +1,37 @@
+/* Ugandans in Italy – site styles. Most layout lives inline in the HTML; this file holds page basics and the responsive rules. */
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid #1D4ED8; outline-offset: 2px; }
+[hidden] { display: none !important; }
+summary::-webkit-details-marker { display: none; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body{margin:0}
+a{color:#B00D24}a:hover{color:#111111}
+.gal-grid{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px}
+.gal-big{grid-column:span 2;grid-row:span 2}
+.gal-tall{grid-row:span 2}
+.gal-wide{grid-column:span 2}
+@media (max-width: 760px){.gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gal-big,.gal-wide{grid-column:1/-1;grid-row:span 1}.gal-big{grid-row:span 2}.gal-tall{grid-row:span 2}}
+.pt-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width: 900px){.pt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pt-grid > :last-child{grid-column:1 / -1}}
+.ev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ev-feature{grid-column:1;grid-row:1 / span 5}
+@media (max-width: 860px){.ev-grid{grid-template-columns:minmax(0,1fr)}.ev-feature{grid-row:auto}}
+.lead-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.lead-pres{grid-column:span 4}
+.lead-grid{align-items:stretch !important}
+@media (max-width: 760px){.mem-checks{display:none !important}}
+.nc-check{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.nc-toggle{display:none}
+.nc-check:focus-visible ~ .nc-toggle{outline:3px solid #1D4ED8;outline-offset:2px}
+@media (max-width: 760px){.nc-extra{display:none !important}.nc-check:checked ~ .nc-list .nc-extra{display:flex !important}.nc-toggle{display:flex}.nc-less{display:none}.nc-check:checked ~ .nc-toggle .nc-less{display:inline}.nc-check:checked ~ .nc-toggle .nc-all{display:none}}
+@media (max-width: 760px){.city-tags{display:none !important}}
+.lead-more{margin-top:auto !important}
+@media (max-width: 900px){.lead-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lead-pres{grid-column:1/-1}}
+.site-nav{order:3;width:100%;padding-top:2px}
+@media (max-width: 760px){.hero-media{grid-template-columns:minmax(0,1fr) !important;gap:12px !important}.hero-foot{display:none !important}.hero-cake{grid-row:auto !important;min-height:0 !important;height:190px !important}.hero-next{min-height:0 !important;gap:10px !important;order:-1}}
+@media (max-width: 760px){
+.site-nav{order:3 !important;width:100% !important;flex-wrap:nowrap !important;overflow-x:auto !important;gap:20px !important;padding:4px 0 6px !important;white-space:nowrap;-webkit-overflow-scrolling:touch}
+}
