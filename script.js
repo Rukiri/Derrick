@@ -76,6 +76,16 @@
     if (searchBtn) searchBtn.addEventListener('click', filter);
   }
 
+
+  // Phone menu: close after choosing a section
+  var menuToggle = document.getElementById('menu-toggle');
+  if (menuToggle) {
+    document.querySelectorAll('.site-nav a, .m-drawer a').forEach(function (a) {
+      a.addEventListener('click', function () { menuToggle.checked = false; });
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menuToggle.checked = false; });
+  }
+
   // Contact form: opens the visitor's email app with the message filled in
   var form = document.querySelector('.js-contact');
   if (form) {
