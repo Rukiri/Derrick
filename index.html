@@ -14,7 +14,7 @@
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #111111; background: #FFFFFF; font-size: 16px; line-height: 1.55">
 
-<div style="display: flex; height: 8px">
+<div class="top-stripe" style="display: flex; height: 8px">
 <div style="flex: 1; background: #111111"></div>
 <div style="flex: 1; background: #FCDC04"></div>
 <div style="flex: 1; background: #D90000"></div>
@@ -23,7 +23,7 @@
 <div style="flex: 1; background: #CE2B37"></div>
 </div>
 
-<header style="border-bottom: 1px solid #E6E3DC">
+<header class="site-header" style="border-bottom: 1px solid #E6E3DC">
 <div style="max-width: 1240px; margin: 0 auto; padding: 18px clamp(18px, 5vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#top" class="brand" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #111111">
 <img src="images/logo.jpg" alt="Ugandans in Italy logo" class="brand-logo" style="width: 56px; height: 56px; border-radius: 50%; display: block; flex-shrink: 0">
@@ -242,9 +242,10 @@ Palermo</span>
 </div>
 <div style="display: contents">
 <h3 style="margin: 0; font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: 24px; align-self: end">2027 Events Calendar</h3>
+<input type="checkbox" id="ev-all" class="ev-check">
 <ol style="display: contents">
 
-<li style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
+<li class="" style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
 <div style="width: 54px; flex-shrink: 0; border-radius: 10px; background: #F6F4EF; padding: 6px 0; display: flex; flex-direction: column; align-items: center; line-height: 1.1">
 <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: #B00D24">JAN</span>
 <span style="font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: 20px">30</span>
@@ -258,7 +259,7 @@ Palermo</span>
 </div>
 </li>
 
-<li style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
+<li class="" style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
 <div style="width: 54px; flex-shrink: 0; border-radius: 10px; background: #F6F4EF; padding: 6px 0; display: flex; flex-direction: column; align-items: center; line-height: 1.1">
 <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: #B00D24">APR</span>
 <span style="font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: 20px">3</span>
@@ -272,7 +273,7 @@ Palermo</span>
 </div>
 </li>
 
-<li style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
+<li class="ev-extra" style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
 <div style="width: 54px; flex-shrink: 0; border-radius: 10px; background: #F6F4EF; padding: 6px 0; display: flex; flex-direction: column; align-items: center; line-height: 1.1">
 <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: #B00D24">JUN</span>
 <span style="font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: 20px">5</span>
@@ -286,7 +287,7 @@ Palermo</span>
 </div>
 </li>
 
-<li style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
+<li class="ev-extra" style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
 <div style="width: 54px; flex-shrink: 0; border-radius: 10px; background: #F6F4EF; padding: 6px 0; display: flex; flex-direction: column; align-items: center; line-height: 1.1">
 <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: #B00D24">SUMMER</span>
 <span style="font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: 20px">☀</span>
@@ -300,7 +301,7 @@ Palermo</span>
 </div>
 </li>
 
-<li style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
+<li class="ev-extra" style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
 <div style="width: 54px; flex-shrink: 0; border-radius: 10px; background: #F6F4EF; padding: 6px 0; display: flex; flex-direction: column; align-items: center; line-height: 1.1">
 <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: #B00D24">OCT</span>
 <span style="font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: 20px">2</span>
@@ -314,7 +315,7 @@ Palermo</span>
 </div>
 </li>
 
-<li style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
+<li class="ev-extra" style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #E6E3DC; border-radius: 14px; padding: 12px 14px; list-style: none">
 <div style="width: 54px; flex-shrink: 0; border-radius: 10px; background: #F6F4EF; padding: 6px 0; display: flex; flex-direction: column; align-items: center; line-height: 1.1">
 <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: #B00D24">TBA</span>
 <span style="font-family: 'Bricolage Grotesque', Inter, sans-serif; font-weight: 800; font-size: 20px">…</span>
@@ -327,6 +328,7 @@ Palermo</span>
 </li>
 
 </ol>
+<label for="ev-all" class="ev-toggle" style="min-height: 44px; align-items: center; color: #1D4ED8; font-weight: 600; font-size: 15px; cursor: pointer"><span class="ev-all">Show all 2027 events</span><span class="ev-less">Show fewer events</span></label>
 <p style="grid-column: 1 / -1; margin: 4px 0 0; font-size: 13px; color: #4A463F"><strong>Please note:</strong> exact event dates, venues and further details will be communicated by the Executive Committee.</p>
 </div>
 </div>
@@ -486,28 +488,6 @@ Palermo</span>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
 
-<div class="js-biz" data-cat="Travel and tourism" data-city="Turin" style="border: 1px solid #E6E3DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
-
-<div style="height: 150px; background: #FFF9F6; display: flex; align-items: center; justify-content: center; padding: 10px; box-sizing: border-box"><img src="images/partner-nextstop.png" alt="NextStop Africa Tours Agency logo" style="display: block; max-height: 130px; max-width: 100%; object-fit: contain"></div>
-
-<div style="padding: 18px; display: flex; flex-direction: column; gap: 8px; flex: 1">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; background: #FCDC04; border-radius: 999px; padding: 3px 10px">Travel and tourism</span>
-<div style="font-weight: 600; font-size: 18px">NextStop Africa Tours Agency</div>
-
-<button type="button" data-toggle aria-expanded="false" style="align-self: flex-start; border: 0; background: transparent; color: #1D4ED8; padding: 0; min-height: 40px; font: inherit; font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 6px; cursor: pointer">See more<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform: none"><path d="M6 9l6 6 6-6"></path></svg></button>
-
-<div class="js-more" hidden style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #4A463F"><span>Family-owned tour company run by one of our members in Turin, with Uganda as its primary destination.</span><span>The company organises tours and travel experiences across Africa, including Uganda, Rwanda, Tanzania, Kenya, Algeria and Tunisia. It also provides travel consultancy for anyone interested in overland journeys from Europe to Africa, whether by car, bicycle or other means of transport.</span></div>
-
-<div class="js-more" hidden style="border-top: 1px solid #E6E3DC; padding-top: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
-<span style="font-size: 14px; font-weight: 500">Turin</span>
-
-<a href="https://nextstopafricatours.com/" target="_blank" rel="noopener noreferrer" style="font-size: 14px; font-weight: 600; color: #1D4ED8">Visit website ↗</a>
-
-</div>
-
-</div>
-</div>
-
 <div class="js-biz" data-cat="African groceries" data-city="Parma" style="border: 1px solid #E6E3DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
 
 <img src="images/business-toke.jpg" alt="Ugandan products on display: Uganda Waragi gin, spices and beaded crafts" style="display: block; width: 100%; height: 150px; object-fit: cover; object-position: 50% 40%">
@@ -574,6 +554,28 @@ Palermo</span>
 <span style="font-size: 14px; font-weight: 500">Milan</span>
 
 <a href="https://wa.me/393401541074" target="_blank" rel="noopener noreferrer" style="font-size: 14px; font-weight: 600; color: #1D4ED8">WhatsApp ↗</a>
+
+</div>
+
+</div>
+</div>
+
+<div class="js-biz" data-cat="Travel and tourism" data-city="Turin" style="border: 1px solid #E6E3DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+
+<div style="height: 150px; background: #FFF9F6; display: flex; align-items: center; justify-content: center; padding: 10px; box-sizing: border-box"><img src="images/partner-nextstop.png" alt="NextStop Africa Tours Agency logo" style="display: block; max-height: 130px; max-width: 100%; object-fit: contain"></div>
+
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; background: #FCDC04; border-radius: 999px; padding: 3px 10px">Travel and tourism</span>
+<div style="font-weight: 600; font-size: 18px">NextStop Africa Tours Agency</div>
+
+<button type="button" data-toggle aria-expanded="false" style="align-self: flex-start; border: 0; background: transparent; color: #1D4ED8; padding: 0; min-height: 40px; font: inherit; font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 6px; cursor: pointer">See more<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform: none"><path d="M6 9l6 6 6-6"></path></svg></button>
+
+<div class="js-more" hidden style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #4A463F"><span>Family-owned tour company run by one of our members in Turin, with Uganda as its primary destination.</span><span>The company organises tours and travel experiences across Africa, including Uganda, Rwanda, Tanzania, Kenya, Algeria and Tunisia. It also provides travel consultancy for anyone interested in overland journeys from Europe to Africa, whether by car, bicycle or other means of transport.</span></div>
+
+<div class="js-more" hidden style="border-top: 1px solid #E6E3DC; padding-top: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 14px; font-weight: 500">Turin</span>
+
+<a href="https://nextstopafricatours.com/" target="_blank" rel="noopener noreferrer" style="font-size: 14px; font-weight: 600; color: #1D4ED8">Visit website ↗</a>
 
 </div>
 
